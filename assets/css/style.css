@@ -458,7 +458,7 @@ a:hover { color: #000000; }
   text-align: center;
   width: max-content;
   min-width: 100%;
-  margin: -4px;
+  margin: 0;
 }
 .lanes__table thead th { font-size: 11px; font-weight: 700; width: 48px; padding: 0 0 2px; }
 .lanes__table tbody th {
@@ -595,7 +595,9 @@ a:hover { color: #000000; }
   .masthead__logo img { height: 50px; max-width: 220px; }
   .masthead__tools { display: flex; align-items: center; gap: 14px; margin-left: auto; }
   .masthead__cta { display: inline-flex; }
-  .logo-slot--onk { margin-left: 0; }
+  .masthead__logo,
+  .btn-menu { order: 0; }
+  .logo-slot--onk { order: 0; margin-left: 0; }
   .masthead .status { order: 0; width: auto; margin: 0; padding: 8px 12px; white-space: nowrap; }
 
   .intro .btn,
@@ -640,7 +642,7 @@ a:hover { color: #000000; }
   .partners { gap: 10px; padding: 12px 14px; }
   .partners__copy { width: auto; margin-left: auto; font-size: 13px; padding-top: 0; }
   .logo-slot { min-width: 140px; }
-  .logo-slot--onk { width: 150px; height: 44px; }
+  .logo-slot--onk { width: 150px; height: 44px; font-size: 11px; line-height: 1.2; }
 
   .quickbar { display: none; }
 
