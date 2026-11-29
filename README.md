@@ -20,6 +20,22 @@ python -m http.server 8000
 
 utána a böngészőben `http://localhost:8000`.
 
+## Oldalak
+
+| | |
+|---|---|
+| `index.html` | főoldal |
+| `belepok-es-arak.html` | belépők és árak |
+
+## Belépő logóanimáció
+
+A főoldal a közös ernyőlogóval indul, amiből nagyjából másfél másodperc alatt
+az uszoda saját logója marad meg. A vásznon lévő `Logoanim` artboardból jött át,
+ugyanazokkal az időzítésekkel. Tisztán CSS, tehát JavaScript nélkül is lefut és
+eltűnik; a JavaScript csak kiveszi utána az elemet a DOM-ból. Aki a rendszerében
+kérte a mozgás csökkentését, annak egyáltalán nem játszódik le. Az aloldalak
+animáció nélkül, egyből a tartalommal nyílnak.
+
 ## Mit mutat
 
 - Intézményi sáv a három létesítménnyel (Uszoda, Tichy, Káptalanfüred)
@@ -43,13 +59,18 @@ Három dolog tényleg működik, nem csak kép:
 
 - **Fotók.** A négy kép ideiglenes, a rajzokból átvett helyőrző. A képeken lévő
   fehér feliratok mondják meg, milyen saját fotó kerül majd a helyükre.
-- **Árak.** A `[ÁR] Ft` helyére a 2027-es díjtételek jönnek.
+- **Árak.** Az árak oldalon a jelenleg érvényes, 2026-os díjtételek szerepelnek,
+  a `Dijtetelek_2027_dontes-elokeszito.docx` piaci összehasonlító táblázatából.
+  A javasolt 2027-es árak szándékosan nincsenek az oldalon, mert a repó nyilvános,
+  a díjtételekről pedig még nem született döntés. A szögletes zárójeles részek
+  (időszakok, életkori határ, fizetési módok, bérletszabályok) olyan adatok,
+  amiket nem találtam meg sehol, ezekre az intézménytől kell pontos szöveg.
 - **Hírek.** A három kártya címe a kispestisport.hu és a kaptalanfurediudulo.hu
   friss híreiből töltődik majd.
 - **Sávbeosztás.** Mintaadat, nem a valós heti beosztás.
 - **Partnerlogók.** Kispest Önkormányzata, AYCM, AUMOVIO: szaggatott keretes
   helyőrzők, a logófájlok még hiányoznak.
-- **Aloldalak.** Egyelőre csak a főoldal van meg, a linkek `#`-re mutatnak.
+- **Aloldalak.** A főoldal és az árak oldal van meg, a többi link `#`-re mutat.
 
 ## Szerkezet
 

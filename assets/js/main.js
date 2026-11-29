@@ -7,6 +7,17 @@
 (function () {
   'use strict';
 
+  /* ---- 0. Belépő logóanimáció ------------------------------------------ */
+
+  // A megjelenést és az eltűnést a CSS intézi, hogy JavaScript nélkül is
+  // lefusson. Itt csak kivesszük az elemet, miután elhalványult.
+  var intro = document.getElementById('intro-anim');
+  if (intro) {
+    setTimeout(function () {
+      if (intro.parentNode) { intro.parentNode.removeChild(intro); }
+    }, 2100);
+  }
+
   /* ---- 1. Főmenü -------------------------------------------------------- */
 
   var menu = document.getElementById('fomenu');
