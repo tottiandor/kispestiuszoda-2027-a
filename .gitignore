@@ -1,0 +1,14 @@
+# Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Dropbox
+.dropbox
+.dropbox.attr
+*.sb-*
+
+# szerkesztők
+.vscode/
+.idea/
+*~
