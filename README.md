@@ -27,6 +27,7 @@ utána a böngészőben `http://localhost:8000`.
 | `index.html` | főoldal |
 | `belepok-es-arak.html` | belépők és árak |
 | `tanfolyamok.html` | tanfolyamok és nyári tábor |
+| `savbeosztas.html` | heti sávbeosztás |
 
 ## Belépő logóanimáció
 
@@ -74,7 +75,12 @@ Három dolog tényleg működik, nem csak kép:
   csoportok kezdési időpontjai pedig az `Oktatói ÓRAREND_2026_2027.xlsx`-ből.
   A tanév közbeni tanfolyamok díja és a csoportbeosztás sehol nem szerepelt,
   ezért helyőrző.
-- **Sávbeosztás.** Mintaadat, nem a valós heti beosztás.
+- **Sávbeosztás.** Mintaadat, nem a valós heti beosztás. A két medence és a
+  jelölésrendszer a mostani oldal sávbeosztásáról való
+  (`Honlap/2024-03-20 új honlap/screencapture-kispestiuszoda-hu-savbeosztas-...png`):
+  33 méteres medence hat sávval és tanmedence. A mostani oldal egyetlen piros-zöld
+  képet mutat, ez helyett itt valódi táblázat van, naponként, mobilon is olvashatóan.
+  A valós beosztás betöltése a pénztárrendszerből külön feladat.
 - **Partnerlogók.** Kispest Önkormányzata, AYCM, AUMOVIO: szaggatott keretes
   helyőrzők, a logófájlok még hiányoznak.
 - **Aloldalak.** A főoldal és az árak oldal van meg, a többi link `#`-re mutat.

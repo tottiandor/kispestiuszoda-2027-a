@@ -901,3 +901,62 @@ a:hover { color: #000000; }
   .course__lead { grid-column: 1; }
   .course__price { grid-column: 2; grid-row: 1 / span 3; text-align: right; align-self: start; }
 }
+
+/* --- sávbeosztás --------------------------------------------------------- */
+
+.daytabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.daytabs[hidden] { display: none; }
+.daytab {
+  appearance: none;
+  flex: 1 1 auto;
+  min-height: 48px;
+  padding: 0 12px;
+  background: var(--white);
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 17px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.daytab:hover { background: var(--grey-100); }
+.daytab[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.daytab__hosszu { display: none; }
+
+.days { display: grid; gap: 28px; }
+.daypanel__h {
+  margin: 0 0 10px;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.c--z { background: #55595B; color: var(--white); }
+
+.lanes__table--het thead th { font-size: 11px; width: 58px; }
+.lanes__table--het tbody th { width: 58px; font-size: 12px; }
+
+.legend--nagy { gap: 10px 20px; font-size: 14px; }
+.legend--nagy li { display: flex; align-items: center; gap: 8px; }
+.legend__swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex: none;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+@media (min-width: 768px) {
+  .daytab { flex: 0 0 auto; padding: 0 18px; }
+  .daytab__hosszu { display: inline; }
+  .daytab__rovid { display: none; }
+  .lanes__table--het { table-layout: fixed; width: 100%; }
+  .lanes__table--het thead th { width: auto; font-size: 12px; }
+  .lanes__table--het tbody th { width: 64px; font-size: 13px; }
+}

@@ -123,4 +123,58 @@
   }
 
   aktualisSavKiemelese();
+
+  /* ---- 4. Napváltó a sávbeosztás oldalon -------------------------------- */
+
+  // JavaScript nélkül mind a hét nap egymás alatt látszik. Ha van JavaScript,
+  // előjön a napválasztó, és csak a kiválasztott nap marad a képernyőn.
+  function napvaltoInditasa() {
+    var valaszto = document.getElementById('napvalaszto');
+    var tarolo = document.getElementById('napok');
+    if (!valaszto || !tarolo) { return; }
+
+    var gombok = valaszto.querySelectorAll('.daytab');
+    var panelek = tarolo.querySelectorAll('.daypanel');
+    var ma = new Date().getDay();
+    var mostOra = new Date().getHours();
+
+    function valaszt(nap) {
+      var i;
+      for (i = 0; i < gombok.length; i++) {
+        var aktiv = Number(gombok[i].getAttribute('data-nap')) === nap;
+        gombok[i].setAttribute('aria-pressed', aktiv ? 'true' : 'false');
+      }
+      for (i = 0; i < panelek.length; i++) {
+        panelek[i].hidden = Number(panelek[i].getAttribute('data-nap')) !== nap;
+      }
+      oraKiemelese(nap);
+    }
+
+    function oraKiemelese(nap) {
+      var i, j;
+      for (i = 0; i < panelek.length; i++) {
+        var sorok = panelek[i].querySelectorAll('tbody tr');
+        var mai = Number(panelek[i].getAttribute('data-nap')) === ma && nap === ma;
+        for (j = 0; j < sorok.length; j++) {
+          var ez = mai && Number(sorok[j].getAttribute('data-ora')) === mostOra;
+          var cellak = sorok[j].querySelectorAll('td');
+          for (var k = 0; k < cellak.length; k++) {
+            if (ez) { cellak[k].classList.add('is-now'); }
+            else { cellak[k].classList.remove('is-now'); }
+          }
+        }
+      }
+    }
+
+    for (var i = 0; i < gombok.length; i++) {
+      gombok[i].addEventListener('click', function () {
+        valaszt(Number(this.getAttribute('data-nap')));
+      });
+    }
+
+    valaszto.hidden = false;
+    valaszt(ma);
+  }
+
+  napvaltoInditasa();
 })();
