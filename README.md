@@ -26,6 +26,7 @@ utána a böngészőben `http://localhost:8000`.
 |---|---|
 | `index.html` | főoldal |
 | `belepok-es-arak.html` | belépők és árak |
+| `tanfolyamok.html` | tanfolyamok és nyári tábor |
 
 ## Belépő logóanimáció
 
@@ -67,6 +68,12 @@ Három dolog tényleg működik, nem csak kép:
   amiket nem találtam meg sehol, ezekre az intézménytől kell pontos szöveg.
 - **Hírek.** A három kártya címe a kispestisport.hu és a kaptalanfurediudulo.hu
   friss híreiből töltődik majd.
+- **Tanfolyamok.** A nyári intenzív tanfolyam és a napközis tábor időpontjai és
+  díjai a 2026-os A5 szóróról valók
+  (`Tanfolyam-tábor/2026/260415_kispesti_uszoda_A5_szoro_nyomda.pdf`), a délutáni
+  csoportok kezdési időpontjai pedig az `Oktatói ÓRAREND_2026_2027.xlsx`-ből.
+  A tanév közbeni tanfolyamok díja és a csoportbeosztás sehol nem szerepelt,
+  ezért helyőrző.
 - **Sávbeosztás.** Mintaadat, nem a valós heti beosztás.
 - **Partnerlogók.** Kispest Önkormányzata, AYCM, AUMOVIO: szaggatott keretes
   helyőrzők, a logófájlok még hiányoznak.
