@@ -10,7 +10,9 @@ HTML-oldal, keretrendszer és build nélkül, hogy bárhol megnyitható legyen.
 
 ## Megnyitás
 
-Elég kettőt kattintani az `index.html` fájlra. Ha szerverről kell futnia:
+Élőben: <https://tottiandor.github.io/kispestiuszoda-2027-a/>
+
+Helyben elég kettőt kattintani az `index.html` fájlra. Ha szerverről kell futnia:
 
 ```
 python -m http.server 8000
