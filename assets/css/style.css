@@ -16,6 +16,10 @@
   --white: #FFFFFF;
   --red: #B3261E;
 
+  /* a márkaszínre kerülő szöveg és a sötétebb árnyalat, témánként felülírva */
+  --on-brand: #FFFFFF;
+  --brand-dark: #00406F;
+
   --display: "Big Shoulders Display", "Arial Narrow", system-ui, sans-serif;
   --body: Ubuntu, system-ui, -apple-system, "Segoe UI", sans-serif;
 
@@ -102,8 +106,8 @@ a:hover { color: #000000; }
   font-weight: 700;
   text-decoration: none;
 }
-.btn--blue { background: var(--blue); color: var(--white); }
-.btn--blue:hover { background: #00406F; color: var(--white); }
+.btn--blue { background: var(--blue); color: var(--on-brand); }
+.btn--blue:hover { background: var(--brand-dark); color: var(--on-brand); }
 .btn--white { background: var(--white); color: var(--ink); }
 .btn--white:hover { background: var(--grey-100); }
 
@@ -130,7 +134,7 @@ a:hover { color: #000000; }
 .btn-menu:hover { background: var(--grey-100); }
 
 .link-inv {
-  color: var(--white);
+  color: var(--on-brand);
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -148,7 +152,7 @@ a:hover { color: #000000; }
   white-space: nowrap;
   padding: 10px 0;
 }
-.link-more:hover { color: #00406F; text-decoration: underline; text-underline-offset: 4px; }
+.link-more:hover { color: var(--brand-dark); text-decoration: underline; text-underline-offset: 4px; }
 
 .logo-slot {
   height: 40px;
@@ -362,7 +366,7 @@ a:hover { color: #000000; }
 
 /* --- kék bevezető -------------------------------------------------------- */
 
-.intro { background: var(--blue); color: var(--white); }
+.intro { background: var(--blue); color: var(--on-brand); }
 .intro__grid {
   padding: 28px var(--pad);
   display: grid;
@@ -373,7 +377,7 @@ a:hover { color: #000000; }
 .intro__actions { display: flex; flex-direction: column; gap: 2px; }
 
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; }
-.stat { border-left: 2px solid var(--white); padding-left: 10px; }
+.stat { border-left: 2px solid var(--on-brand); padding-left: 10px; }
 .stat__num {
   font-family: var(--display);
   font-weight: 800;
@@ -471,7 +475,7 @@ a:hover { color: #000000; }
 .lanes__table abbr { text-decoration: none; border: 0; }
 .c { padding: 9px 0; font-size: 13px; font-weight: 700; }
 .c--k { background: var(--blue-light); color: var(--ink); }
-.c--t { background: var(--blue); color: var(--white); }
+.c--t { background: var(--blue); color: var(--on-brand); }
 .c--e { background: var(--grey-100); color: var(--ink); }
 .is-now { outline: 3px solid var(--ink); outline-offset: -3px; }
 
@@ -519,7 +523,7 @@ a:hover { color: #000000; }
 
 .footer {
   background: var(--blue);
-  color: var(--white);
+  color: var(--on-brand);
   border-top-left-radius: 40px;
   font-size: 15px;
 }
@@ -541,7 +545,7 @@ a:hover { color: #000000; }
   margin: 0 0 4px;
 }
 .footer p { margin: 0; line-height: 1.6; }
-.footer a { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.footer a { color: var(--on-brand); text-decoration: underline; text-underline-offset: 3px; }
 .footer nav a { display: block; padding: 7px 0; }
 
 .partners {
@@ -574,13 +578,13 @@ a:hover { color: #000000; }
   justify-content: center;
   gap: 3px;
   min-height: 60px;
-  color: var(--white);
+  color: var(--on-brand);
   text-decoration: none;
   font-size: 13px;
   font-weight: 700;
 }
 .quickbar a + a { border-left: 1px solid rgba(255,255,255,.3); }
-.quickbar a:hover { background: #00406F; color: var(--white); }
+.quickbar a:hover { background: var(--brand-dark); color: var(--on-brand); }
 
 /* ==========================================================================
    Tábla és asztali nézet
@@ -720,12 +724,12 @@ a:hover { color: #000000; }
 
 .pagehead {
   background: var(--blue);
-  color: var(--white);
+  color: var(--on-brand);
   border-bottom-right-radius: clamp(100px, 18vw, 240px);
   padding: 20px 0 clamp(36px, 5vw, 56px);
 }
 .crumbs { font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.crumbs a { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+.crumbs a { color: var(--on-brand); text-decoration: underline; text-underline-offset: 3px; }
 .crumbs span[aria-hidden] { opacity: .6; }
 .pagehead__kicker {
   margin: 20px 0 0;
@@ -921,7 +925,7 @@ a:hover { color: #000000; }
   cursor: pointer;
 }
 .daytab:hover { background: var(--grey-100); }
-.daytab[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.daytab[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--on-brand); }
 .daytab__hosszu { display: none; }
 
 .days { display: grid; gap: 28px; }
@@ -960,3 +964,92 @@ a:hover { color: #000000; }
   .lanes__table--het thead th { width: auto; font-size: 12px; }
   .lanes__table--het tbody th { width: 64px; font-size: 13px; }
 }
+
+/* ==========================================================================
+   Témák
+   A három intézmény ugyanazokat a komponenseket használja, csak a
+   márkaszínek cserélődnek. Káptalanfüreden a narancs alapon sötét a szöveg.
+   ========================================================================== */
+
+.tema-tichy {
+  --blue: #1E5B20;
+  --blue-mid: #42913A;
+  --blue-light: #66BD55;
+  --brand-dark: #143F16;
+}
+
+.tema-kaptalanfured {
+  --blue: #F5821F;
+  --blue-mid: #FAA436;
+  --blue-light: #FFCB04;
+  --on-brand: #231F20;
+  --brand-dark: #D9700F;
+}
+
+/* Világos fotón sötét címsor, ezért itt világos fátyol kerül a kép aljára. */
+.tema-kaptalanfured .hero__kicker,
+.tema-kaptalanfured .hero__h1 { color: var(--ink); }
+.tema-kaptalanfured .hero__shade {
+  background: linear-gradient(to top, rgba(255,255,255,.78) 0%, rgba(255,255,255,.32) 45%, rgba(255,255,255,0) 72%);
+}
+.tema-kaptalanfured .footer a:hover,
+.tema-kaptalanfured .quickbar a:hover { color: var(--ink); }
+
+/* Tichy: két hírkártya három helyett */
+.news--ketto { grid-template-columns: minmax(0, 1fr); }
+
+/* szabad és foglalt pályaidő */
+.c--free {
+  background: var(--white);
+  color: var(--blue);
+  border: 2px solid var(--blue);
+  padding: 7px 0;
+  font-size: 11px;
+  font-weight: 700;
+}
+.c--busy { background: var(--grey-200); color: var(--ink); padding: 9px 0; font-size: 11px; }
+
+.lanes__table--palya thead th { font-size: 12px; width: 52px; }
+.lanes__table--palya tbody th { width: 86px; font-size: 13px; }
+
+/* időjárás */
+.weather { display: grid; gap: 16px; background: var(--grey-100); padding: 16px; }
+.weather__now { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-content: start; }
+.weather__tile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  background: var(--white);
+  border: 1px solid var(--grey-200);
+}
+.weather__tile span { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+.weather__tile b { font-family: var(--display); font-weight: 800; font-size: clamp(28px, 4vw, 40px); line-height: 1; }
+.weather__note { grid-column: 1 / -1; margin: 6px 0 0; font-size: 15px; }
+.weather__days { background: var(--white); border: 1px solid var(--grey-200); padding: 16px 18px; }
+.weather__days h3 { margin: 0 0 6px; font-size: 22px; text-transform: uppercase; }
+.weather__day {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--grey-200);
+  font-size: 15px;
+}
+
+@media (min-width: 768px) {
+  .news--ketto { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .weather { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; padding: 24px; }
+  .weather__now { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .weather__tile { padding: 18px; }
+  .lanes__table--palya { table-layout: fixed; width: 100%; }
+  .lanes__table--palya thead th { width: auto; }
+}
+
+/* uszodakék hírkártya a másik két oldalon, a téma színétől függetlenül */
+.card--blue { border-top: 6px solid #2082C1; }
+
+.status__ikon { width: 18px; height: 18px; flex: none; color: #2082C1; }
+
+.weather__day:last-of-type { border-bottom: 0; }
+.weather__days .lanes__note { margin: 10px 0 0; }

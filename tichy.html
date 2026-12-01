@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tichy Lajos Sportközpont | Pálya van. Csapat kell.</title>
+<meta name="description" content="A Tichy Lajos Sportközpont hivatalos oldala: pályabérlés, pályabeosztás és a kerület sportrendezvényei. Budapest XIX. kerület, Katona József utca 3.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/logo-tichy.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Ubuntu:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="tema-tichy">
+
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+
+<nav class="instbar" aria-label="Az intézmény oldalai">
+  <div class="instbar__inner">
+    <a href="index.html">Uszoda</a>
+    <a href="tichy.html" aria-current="page" class="is-current">Tichy és rendezvények</a>
+    <a href="kaptalanfured.html">Káptalanfüred</a>
+    <span class="instbar__note">Kispesti Uszoda és Sportközpont intézményei</span>
+  </div>
+</nav>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="masthead__logo" href="tichy.html" aria-label="Tichy Lajos Sportközpont, főoldal">
+      <img src="assets/img/logo-tichy.svg" alt="Tichy Lajos Sportközpont logó" width="180" height="50">
+    </a>
+
+    <div class="masthead__tools">
+      <p class="status" id="nyitvatartas-jelzo" data-hetkoznap="6-19" data-hetvege="6-19" hidden>
+        <span class="status__dot" aria-hidden="true"></span>
+        <b class="status__label">Most nyitva</b>
+        <span class="status__detail">ma 19:00-ig</span>
+      </p>
+
+      <button type="button" class="btn-menu" id="menu-nyit" aria-expanded="false" aria-controls="fomenu">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menü
+      </button>
+
+      <a class="btn btn--blue masthead__cta" href="#palyaberles">Pályabérlés</a>
+
+      <div class="logo-slot logo-slot--onk" aria-hidden="true">Kispest<br>Önkormányzata<br>logó</div>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="fomenu" hidden>
+  <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Főmenü">
+    <div class="menu__top">
+      <span class="menu__title">Menü</span>
+      <button type="button" class="btn-menu btn-menu--close" id="menu-zar">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        Bezárás
+      </button>
+    </div>
+    <div class="menu__cols">
+      <nav aria-label="Sportközpont">
+        <h2 class="menu__h">Sportközpont</h2>
+        <a href="#palyabeosztas">Pályabeosztás</a>
+        <a href="#palyaberles">Pályabérlés és árak</a>
+        <a href="#rendezvenyek">Sportrendezvények</a>
+        <a href="#">Nyitvatartás</a>
+        <a href="#">Házirend</a>
+      </nav>
+      <nav aria-label="Intézmény">
+        <h2 class="menu__h">Intézmény</h2>
+        <a href="#">Rólunk</a>
+        <a href="#">Közérdekű adatok</a>
+        <a href="#">SZMSZ és szabályzatok</a>
+        <a href="#">Pályázatok</a>
+        <a href="#">Álláshirdetések</a>
+      </nav>
+      <nav aria-label="Létesítmények">
+        <h2 class="menu__h">Létesítmények</h2>
+        <a href="index.html">Kispesti Uszoda</a>
+        <a href="tichy.html">Tichy Lajos Sportközpont</a>
+        <a href="kaptalanfured.html">Káptalanfüredi Tábor</a>
+      </nav>
+      <div class="menu__contact">
+        <h2 class="menu__h">Kapcsolat</h2>
+        <p>1194 Budapest,<br>Katona József u. 3.</p>
+        <p><a href="tel:+3617213330">+36 1 721 3330</a><br>
+           <a href="mailto:sportkozpont@kispest.hu">sportkozpont@kispest.hu</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="hero__media">
+    <img src="assets/img/tichy-hero-palya.jpg" alt="Műfüves pálya meccs közben, esti fényben">
+    <div class="hero__shade" aria-hidden="true"></div>
+    <p class="ph">Helyőrző. Saját fotó ide: műfüves pálya, meccs közben, esti fényben</p>
+  </div>
+  <div class="hero__text">
+    <div class="wrap">
+      <p class="hero__kicker">Tichy Lajos Sportközpont, Budapest XIX. kerület</p>
+      <h1 class="hero__h1">Pálya van.<br>Csapat kell.</h1>
+    </div>
+  </div>
+</section>
+
+<section class="intro" aria-label="Nyitvatartás és pályabérlés röviden">
+  <div class="wrap intro__grid">
+    <div class="intro__text">
+      <p>A Tichy Lajos Sportközpont a hét minden napján reggel hattól este hétig nyitva. Pályát órára bérelhet bárki, és itt fut össze a kerület sportnaptára is.</p>
+      <div class="intro__actions">
+        <a class="btn btn--white" href="#palyaberles">Pályabérlés
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="link-inv" href="#ma-a-palyakon">Mai szabad pályák</a>
+      </div>
+    </div>
+    <dl class="stats">
+      <div class="stat">
+        <dt class="stat__num">6-19</dt>
+        <dd class="stat__label">minden nap nyitva, óra</dd>
+      </div>
+      <div class="stat">
+        <dt class="stat__num">[x]</dt>
+        <dd class="stat__label">bérelhető pálya</dd>
+      </div>
+      <div class="stat">
+        <dt class="stat__num">[ÁR] Ft</dt>
+        <dd class="stat__label">pályabérlés óránként, ettől</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<main id="tartalom" class="wrap main">
+
+  <section class="feature" id="palyabeosztas">
+    <figure class="feature__media shape-tr">
+      <img src="assets/img/tichy-palyabeosztas.jpg" alt="A pálya felülről, edzés közben">
+      <figcaption class="ph">Helyőrző. Saját fotó ide: pálya felülről, edzés</figcaption>
+    </figure>
+    <div class="feature__body">
+      <div class="feature__head">
+        <p class="feature__num" aria-hidden="true">01</p>
+        <h2 class="feature__h2">Pályabeosztás</h2>
+      </div>
+      <p class="feature__lead">A pályák heti beosztása egy rácsban. A szabad időpontok elsőre szembetűnnek.</p>
+      <p><a class="btn btn--blue" href="#ma-a-palyakon">Beosztás megnézése
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a></p>
+    </div>
+  </section>
+
+  <section class="feature feature--rev" id="palyaberles">
+    <figure class="feature__media shape-tl">
+      <img src="assets/img/tichy-palyaberles.jpg" alt="Baráti meccs, labda a kapuban">
+      <figcaption class="ph">Helyőrző. Saját fotó ide: baráti meccs, labda a kapuban</figcaption>
+    </figure>
+    <div class="feature__body">
+      <div class="feature__head">
+        <p class="feature__num" aria-hidden="true">02</p>
+        <h2 class="feature__h2">Pályabérlés és árak</h2>
+      </div>
+      <p class="feature__lead">Egy alkalomra vagy egész szezonra. Az árak itt vannak, a foglalási kérés egy rövid űrlap.</p>
+      <p><a class="btn btn--blue" href="#">Pályabérlés
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a></p>
+    </div>
+  </section>
+
+  <section class="feature" id="rendezvenyek">
+    <figure class="feature__media shape-tr">
+      <img src="assets/img/tichy-rendezvenyek.jpg" alt="Kerületi sportnap, futók a rajtnál">
+      <figcaption class="ph">Helyőrző. Saját fotó ide: kerületi sportnap, futók a rajtnál</figcaption>
+    </figure>
+    <div class="feature__body">
+      <div class="feature__head">
+        <p class="feature__num" aria-hidden="true">03</p>
+        <h2 class="feature__h2">Sportrendezvények</h2>
+      </div>
+      <p class="feature__lead">Kerületi versenyek, sportnapok és az uszoda úszóversenyei egy naptárban, helyszín szerint szűrhetően.</p>
+      <p><a class="btn btn--blue" href="#">Rendezvénynaptár
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a></p>
+    </div>
+  </section>
+
+  <section class="block" id="ma-a-palyakon">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Élő adat</p>
+          <h2 class="block__h2">Ma a pályákon</h2>
+        </div>
+      </div>
+      <a class="link-more" href="#">Részletek
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <div class="lanes">
+      <div class="lanes__scroll">
+        <table class="lanes__table lanes__table--palya" id="palyatabla">
+          <caption class="sr-only">A pályák mai foglaltsága óránként</caption>
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col" data-ora="6">6</th>
+              <th scope="col" data-ora="7">7</th>
+              <th scope="col" data-ora="8">8</th>
+              <th scope="col" data-ora="9">9</th>
+              <th scope="col" data-ora="10">10</th>
+              <th scope="col" data-ora="11">11</th>
+              <th scope="col" data-ora="12">12</th>
+              <th scope="col" data-ora="13">13</th>
+              <th scope="col" data-ora="14">14</th>
+              <th scope="col" data-ora="15">15</th>
+              <th scope="col" data-ora="16">16</th>
+              <th scope="col" data-ora="17">17</th>
+              <th scope="col" data-ora="18">18</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">[Pálya 1]</th>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+            </tr>
+            <tr>
+              <th scope="row">[Pálya 2]</th>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+            </tr>
+            <tr>
+              <th scope="row">[Pálya 3]</th>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+            </tr>
+            <tr>
+              <th scope="row">[Pálya 4]</th>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--busy">Foglalt</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+              <td class="c c--free">Szabad</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="legend">
+        <li>Szabad időpontra kattintva indul majd a foglalási kérés.</li>
+        <li>Kiemelt oszlop: most</li>
+      </ul>
+      <p class="lanes__note">Mintaadat, nem a valós beosztás.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Kispest többi létesítménye</p>
+          <h2 class="block__h2">Hírek a többi létesítményből</h2>
+        </div>
+      </div>
+    </div>
+    <div class="news news--ketto">
+      <a class="card card--blue" href="index.html">
+        <span class="card__from">Kispesti Uszoda</span>
+        <b class="card__title">[Friss hír címe a kispestiuszoda.hu-ról]</b>
+        <span class="card__link">kispestiuszoda.hu
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+      <a class="card card--orange" href="kaptalanfured.html">
+        <span class="card__from">Káptalanfüredi Tábor</span>
+        <b class="card__title">[Friss hír címe a kaptalanfurediudulo.hu-ról]</b>
+        <span class="card__link">kaptalanfurediudulo.hu
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<svg class="wave" aria-hidden="true" viewBox="0 0 1440 40" preserveAspectRatio="none">
+  <path d="M0 22 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V40 H0z" fill="#66BD55"/>
+</svg>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__cols">
+      <div>
+        <h2 class="footer__h">Tichy Lajos Sportközpont</h2>
+        <p>1194 Budapest, Katona József u. 3.<br>
+          <a href="tel:+3617213330">+36 1 721 3330</a><br>
+          <a href="mailto:sportkozpont@kispest.hu">sportkozpont@kispest.hu</a>
+        </p>
+      </div>
+      <nav aria-label="Intézményünk">
+        <h2 class="footer__h">Intézményünk</h2>
+        <a href="#">SZMSZ és szabályzatok</a>
+        <a href="#">Közérdekű adatok</a>
+        <a href="#">Beszámolók</a>
+        <a href="#">Pályázatok</a>
+      </nav>
+      <nav aria-label="Létesítményeink">
+        <h2 class="footer__h">Létesítményeink</h2>
+        <a href="index.html">Kispesti Uszoda</a>
+        <a href="tichy.html">Tichy Lajos Sportközpont</a>
+        <a href="kaptalanfured.html">Káptalanfüredi Tábor</a>
+      </nav>
+      <nav aria-label="Tudnivalók">
+        <h2 class="footer__h">Tudnivalók</h2>
+        <a href="#">Adatkezelés</a>
+        <a href="#">Impresszum</a>
+        <a href="#">Akadálymentességi nyilatkozat</a>
+      </nav>
+    </div>
+
+    <div class="partners">
+      <div class="logo-slot" aria-hidden="true">Kispest Önkormányzata logó</div>
+      <div class="logo-slot" aria-hidden="true">Partnerlogó helye</div>
+      <p class="partners__copy">© Kispesti Uszoda és Sportközpont 2027</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="quickbar" aria-label="Gyors elérés">
+  <a href="tel:+3617213330">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+    Hívás
+  </a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tichy+Lajos+Sportk%C3%B6zpont+Budapest+Katona+J%C3%B3zsef+utca+3" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    Útvonal
+  </a>
+  <a href="mailto:sportkozpont@kispest.hu">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>
+    E-mail
+  </a>
+</nav>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

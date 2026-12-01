@@ -60,10 +60,34 @@
   /* ---- 2. Nyitvatartás -------------------------------------------------- */
 
   // hétfőtől vasárnapig, nyitás és zárás órában
-  var NYITVATARTAS = {
+  var NYITVATARTAS_ALAP = {
     1: [6, 21], 2: [6, 21], 3: [6, 21], 4: [6, 21], 5: [6, 21],
     6: [7, 19], 0: [7, 19]
   };
+
+  // A Tichy a hét minden napján 6-19, ezért a jelzőn data-hetkoznap és
+  // data-hetvege attribútummal felírható más nyitvatartás.
+  function oraPar(ertek) {
+    if (!ertek) { return null; }
+    var reszek = String(ertek).split('-');
+    if (reszek.length !== 2) { return null; }
+    var nyit = parseInt(reszek[0], 10);
+    var zar = parseInt(reszek[1], 10);
+    if (isNaN(nyit) || isNaN(zar)) { return null; }
+    return [nyit, zar];
+  }
+
+  function nyitvatartas(jelzo) {
+    var hetkoznap = oraPar(jelzo.getAttribute('data-hetkoznap'));
+    var hetvege = oraPar(jelzo.getAttribute('data-hetvege'));
+    if (!hetkoznap && !hetvege) { return NYITVATARTAS_ALAP; }
+    hetkoznap = hetkoznap || NYITVATARTAS_ALAP[1];
+    hetvege = hetvege || NYITVATARTAS_ALAP[6];
+    return {
+      1: hetkoznap, 2: hetkoznap, 3: hetkoznap, 4: hetkoznap, 5: hetkoznap,
+      6: hetvege, 0: hetvege
+    };
+  }
 
   function kettoJegy(n) { return (n < 10 ? '0' : '') + n; }
 
@@ -76,8 +100,9 @@
     var most = new Date();
     var nap = most.getDay();
     var perc = most.getHours() * 60 + most.getMinutes();
-    var ma = NYITVATARTAS[nap];
-    var holnap = NYITVATARTAS[(nap + 1) % 7];
+    var rend = nyitvatartas(jelzo);
+    var ma = rend[nap];
+    var holnap = rend[(nap + 1) % 7];
 
     if (perc >= ma[0] * 60 && perc < ma[1] * 60) {
       jelzo.classList.remove('is-closed');
@@ -100,17 +125,24 @@
 
   /* ---- 3. Aktuális idősáv a sávtáblában --------------------------------- */
 
-  function aktualisSavKiemelese() {
-    var tabla = document.getElementById('savtabla');
+  function aktualisSavKiemelese(id) {
+    var tabla = document.getElementById(id);
     if (!tabla) { return; }
 
     var fejek = tabla.querySelectorAll('thead th[data-ora]');
+    if (fejek.length < 2) { return; }
+
+    // az uszodában kétórás sávok vannak, a Tichyn egyórás időpontok
+    var lepes = parseInt(fejek[1].getAttribute('data-ora'), 10)
+              - parseInt(fejek[0].getAttribute('data-ora'), 10);
+    if (!(lepes > 0)) { lepes = 1; }
+
     var ora = new Date().getHours();
     var oszlop = -1;
 
     for (var i = 0; i < fejek.length; i++) {
       var kezdet = parseInt(fejek[i].getAttribute('data-ora'), 10);
-      if (ora >= kezdet && ora < kezdet + 2) { oszlop = i; break; }
+      if (ora >= kezdet && ora < kezdet + lepes) { oszlop = i; break; }
     }
 
     // a rajzon a 10:00-as oszlop a kiemelt, nyitvatartáson kívül ezt hagyjuk
@@ -122,7 +154,8 @@
     });
   }
 
-  aktualisSavKiemelese();
+  aktualisSavKiemelese('savtabla');
+  aktualisSavKiemelese('palyatabla');
 
   /* ---- 4. Napváltó a sávbeosztás oldalon -------------------------------- */
 
@@ -177,4 +210,20 @@
   }
 
   napvaltoInditasa();
+
+  /* ---- 5. Napnevek az előrejelzésben ------------------------------------ */
+
+  // A káptalanfüredi időjárás-blokkban a napok nevei a mai dátumból jönnek.
+  var NAPNEVEK = ['Vasárnap', 'Hétfő', 'Kedd', 'Szerda',
+                  'Csütörtök', 'Péntek', 'Szombat'];
+
+  Array.prototype.forEach.call(
+    document.querySelectorAll('[data-nap-eltolas]'),
+    function (el) {
+      var eltolas = parseInt(el.getAttribute('data-nap-eltolas'), 10);
+      if (isNaN(eltolas)) { return; }
+      if (eltolas === 1) { el.textContent = 'Holnap'; return; }
+      el.textContent = NAPNEVEK[(new Date().getDay() + eltolas) % 7];
+    }
+  );
 })();

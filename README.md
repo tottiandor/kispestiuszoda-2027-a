@@ -1,12 +1,13 @@
-# Kispesti Uszoda, 2027-es weboldal, „A” (Sportklub) irány
+# Kispesti Uszoda és Sportközpont, 2027-es weboldal, „A” (Sportklub) irány
 
-Az uszoda főoldalának működő, reszponzív prototípusa. A Design vászon „Főoldalak”
-lapján lévő két rajzból készült: a `SportklubUszoda` (asztali) és a
-`SportklubUszodaMobil` (mobil) artboardból, az arculati kézikönyv színeivel és
-betűivel.
+A három létesítmény főoldalának működő, reszponzív prototípusa, az uszoda
+aloldalaival együtt. A Design vászon „Főoldalak” lapján lévő rajzokból készült:
+a `SportklubUszoda` és a `SportklubUszodaMobil` (asztali és mobil), a
+`SportklubTichy` és a `SportklubKaptalanfured` artboardból, az arculati
+kézikönyv színeivel és betűivel.
 
-Ez egy bemutatóra készült prototípus, nem a végleges oldal. Egyetlen statikus
-HTML-oldal, keretrendszer és build nélkül, hogy bárhol megnyitható legyen.
+Ez egy bemutatóra készült prototípus, nem a végleges oldal. Statikus HTML,
+keretrendszer és build nélkül, hogy bárhol megnyitható legyen.
 
 ## Megnyitás
 
@@ -28,6 +29,17 @@ utána a böngészőben `http://localhost:8000`.
 | `belepok-es-arak.html` | belépők és árak |
 | `tanfolyamok.html` | tanfolyamok és nyári tábor |
 | `savbeosztas.html` | heti sávbeosztás |
+| `tichy.html` | Tichy Lajos Sportközpont főoldala |
+| `kaptalanfured.html` | Káptalanfüredi Tábor főoldala |
+
+## Három létesítmény, egy stíluslap
+
+Mind a három oldal ugyanazt a `style.css`-t és ugyanazokat a komponenseket
+használja, csak a márkaszínek cserélődnek. Ezt a `<body>`-n lévő osztály
+kapcsolja: `tema-tichy` zöldre, `tema-kaptalanfured` narancsra vált. A
+narancs alapon a szöveg sötét, ezért Káptalanfüreden a főkép aljára világos
+fátyol kerül a sötét helyett, hogy a címsor olvasható maradjon. A rajzon ez
+még sötét címsor volt sötét fátyolon, az nem működött volna.
 
 ## Belépő logóanimáció
 
@@ -55,7 +67,11 @@ Három dolog tényleg működik, nem csak kép:
 1. a főmenü nyílik és záródik (Esc, kívülre kattintás, horgonyok),
 2. a „Most nyitva” jelző a valódi nyitvatartásból számol (hétköznap 6-21,
    hétvégén 7-19),
-3. a sávtáblában az aktuális idősáv kap kiemelést.
+3. a sávtáblában és a Tichy pályatáblájában az aktuális idősáv kap kiemelést,
+4. a káptalanfüredi előrejelzésben a napok nevei a mai dátumból jönnek.
+
+A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap` és
+`data-hetvege` attribútummal állítható, oldalanként.
 
 ## Ami még helyőrző
 
@@ -83,12 +99,22 @@ Három dolog tényleg működik, nem csak kép:
   A valós beosztás betöltése a pénztárrendszerből külön feladat.
 - **Partnerlogók.** Kispest Önkormányzata, AYCM, AUMOVIO: szaggatott keretes
   helyőrzők, a logófájlok még hiányoznak.
-- **Aloldalak.** A főoldal és az árak oldal van meg, a többi link `#`-re mutat.
+- **Tichy.** A „Ma a pályákon” táblázat mintaadat, nem a valós foglaltság, és a
+  pályák nevei is helyőrzők. A pályaszám, a bérleti díj és a nyitvatartás
+  pontosításra vár; a 6-19 a rajzról jött. Szabad időpontra kattintva a
+  foglalási kérés indul majd, ez még nincs bekötve.
+- **Káptalanfüred.** Az időjárás-blokk számai mintaadatok. Élesben időjárás API
+  és a HungaroMet vízhő adna adatot, gyorsítótárral. A faházak száma és az
+  éjszakai ár helyőrző, a foglalási űrlap helyett egyelőre e-mail és telefon.
+- **Aloldalak.** A három főoldal és az uszoda három aloldala van meg, a többi
+  link `#`-re mutat.
 
 ## Szerkezet
 
 ```
-index.html                  a teljes főoldal
+index.html                  az uszoda főoldala
+tichy.html                  a Tichy főoldala
+kaptalanfured.html          a tábor főoldala
 assets/css/style.css        stílusok, mobilra tervezve, 768 és 900 px-nél bővül
 assets/js/main.js           menü, nyitvatartás, aktuális idősáv
 assets/img/                 logó és a négy helyőrző fotó
@@ -102,8 +128,8 @@ assets/img/                 logó és a négy helyőrző fotó
 | mélykék | `#005797` |
 | középkék | `#2082C1` |
 | világoskék | `#4193CD` |
-| zöld | `#42913A` |
-| narancs | `#F5821F` |
+| Tichy zöldjei | `#1E5B20`, `#42913A`, `#66BD55` |
+| Káptalanfüred narancsai | `#F5821F`, `#FAA436`, `#FFCB04` |
 | szürkék | `#E6E7E8`, `#D1D3D4`, `#BCBEC0` |
 
 Címsor: Big Shoulders Display. Szövegtörzs: Ubuntu. Mindkettő Google Fontsról.
