@@ -1053,3 +1053,95 @@ a:hover { color: #000000; }
 
 .weather__day:last-of-type { border-bottom: 0; }
 .weather__days .lanes__note { margin: 10px 0 0; }
+
+/* ==========================================================================
+   Tichy aloldalak
+   ========================================================================== */
+
+/* ingyenes, bárki által használható pályaidő */
+.c--ingyenes {
+  background: var(--blue);
+  color: var(--on-brand);
+  padding: 7px 0;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* dobozos változat a nextup rácsában, ha nem link, hanem szöveg */
+.nextup__box {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  background: var(--grey-100);
+  padding: 20px 22px;
+}
+.nextup__h {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.nextup__box p { margin: 0; }
+
+/* kiemelt rendezvény */
+.spotlight {
+  display: grid;
+  gap: 14px;
+  background: var(--blue);
+  color: var(--on-brand);
+  padding: 24px;
+}
+.spotlight__kicker {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.spotlight__h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(32px, 6vw, 52px);
+  line-height: .95;
+  text-transform: uppercase;
+}
+.spotlight__when { margin: 0; font-size: 18px; font-weight: 700; }
+.spotlight p { margin: 0; max-width: 60ch; }
+.spotlight .btn--white { justify-self: start; }
+
+/* rendezvénynaptár */
+.events { display: grid; }
+.event {
+  display: grid;
+  gap: 4px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--grey-200);
+}
+.event:first-child { border-top: 3px solid var(--ink); }
+.event__date {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.event__h3 { margin: 0; font-size: 18px; line-height: 1.3; }
+.event__meta { margin: 0; font-size: 14px; color: #55595B; }
+
+/* a most jelző csak keret, ezért a jelmagyarázatban kell mögé fehér */
+.legend__swatch.is-now { background: var(--white); }
+
+@media (min-width: 768px) {
+  .spotlight { padding: 32px 36px; gap: 16px; }
+  .event {
+    grid-template-columns: 190px minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 8px 20px;
+  }
+  .event__meta { text-align: right; white-space: nowrap; }
+}

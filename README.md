@@ -31,6 +31,9 @@ utána a böngészőben `http://localhost:8000`.
 | `savbeosztas.html` | heti sávbeosztás |
 | `tichy.html` | Tichy Lajos Sportközpont főoldala |
 | `kaptalanfured.html` | Káptalanfüredi Tábor főoldala |
+| `tichy-palyaberles.html` | pályabérlés és árak |
+| `tichy-palyabeosztas.html` | a műfüves pálya heti beosztása |
+| `tichy-rendezvenyek.html` | sportrendezvények és naptár |
 
 ## Három létesítmény, egy stíluslap
 
@@ -99,10 +102,25 @@ A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap
   A valós beosztás betöltése a pénztárrendszerből külön feladat.
 - **Partnerlogók.** Kispest Önkormányzata, AYCM, AUMOVIO: szaggatott keretes
   helyőrzők, a logófájlok még hiányoznak.
-- **Tichy.** A „Ma a pályákon” táblázat mintaadat, nem a valós foglaltság, és a
-  pályák nevei is helyőrzők. A pályaszám, a bérleti díj és a nyitvatartás
-  pontosításra vár; a 6-19 a rajzról jött. Szabad időpontra kattintva a
-  foglalási kérés indul majd, ez még nincs bekötve.
+- **Tichy.** A főoldal „Ma a pályákon” táblázata és a pályabeosztás rácsa
+  mintaadat, egyetlen kivétellel: a „Szabad a pálya” ingyenes idősávok
+  valósak, a 2025-ös szórólapról (`Dizájnok/2025/szabad a pálya.png`): kedd és
+  csütörtök 14-16, szombat és vasárnap 10-16. A teniszpálya 6 500 Ft-os óradíja
+  a `Sportközpont/Képek, dizájn/Tichy Tenisz.png` szóróról való. A műfüves pálya
+  bérleti díja, a pályaszám és a nyitvatartás pontosításra vár; a 6-19 a
+  rajzról jött. A foglalási űrlap még nincs bekötve, a tenisz ma a
+  kispestiuszoda.hu/tenisz címen megy.
+- **Tichy rendezvények.** A kiemelt esemény valós: 2. Kispesti Sportnap,
+  2026. május 30., a `Sportközpont/Képek, dizájn/260423_tichy_sportnap_2_plakat_terv.pdf`
+  plakátról. A naptár többi sora a
+  `Sportközpont/Programok, rendezvények/Általános iskolai, gimnáziumi és egyéb rendezvények.xlsx`
+  tavaszi eseményeiből jött, 2025-ös időpontokkal, mintaként. Csak a Tichyn
+  tartott események kerültek be. A 2027-es naptár a sportnaptár elfogadása
+  után jön.
+- **Domain.** Az anyagokban két cím szerepel a sportközpontra: a 2025-ös
+  „Szabad a pálya” szórón sport.kispest.hu, a 2026-os sportnap plakátján
+  kispestisport.hu. Az oldalakon az újabb, a kispestisport.hu szerepel.
+  Eldöntendő, melyik marad 2027-re.
 - **Káptalanfüred.** Az időjárás-blokk számai mintaadatok. Élesben időjárás API
   és a HungaroMet vízhő adna adatot, gyorsítótárral. A faházak száma és az
   éjszakai ár helyőrző, a foglalási űrlap helyett egyelőre e-mail és telefon.
@@ -114,6 +132,7 @@ A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap
 ```
 index.html                  az uszoda főoldala
 tichy.html                  a Tichy főoldala
+tichy-*.html                a Tichy három aloldala
 kaptalanfured.html          a tábor főoldala
 assets/css/style.css        stílusok, mobilra tervezve, 768 és 900 px-nél bővül
 assets/js/main.js           menü, nyitvatartás, aktuális idősáv
