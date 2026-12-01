@@ -34,6 +34,9 @@ utána a böngészőben `http://localhost:8000`.
 | `tichy-palyaberles.html` | pályabérlés és árak |
 | `tichy-palyabeosztas.html` | a műfüves pálya heti beosztása |
 | `tichy-rendezvenyek.html` | sportrendezvények és naptár |
+| `kaptalanfured-udules.html` | szállás, árak, foglalás |
+| `kaptalanfured-tabor.html` | csoportos tábor |
+| `kaptalanfured-kornyek.html` | környék és túrák |
 
 ## Három létesítmény, egy stíluslap
 
@@ -122,8 +125,21 @@ A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap
   kispestisport.hu. Az oldalakon az újabb, a kispestisport.hu szerepel.
   Eldöntendő, melyik marad 2027-re.
 - **Káptalanfüred.** Az időjárás-blokk számai mintaadatok. Élesben időjárás API
-  és a HungaroMet vízhő adna adatot, gyorsítótárral. A faházak száma és az
-  éjszakai ár helyőrző, a foglalási űrlap helyett egyelőre e-mail és telefon.
+  és a HungaroMet vízhő adna adatot, gyorsítótárral. A foglalási űrlap helyett
+  egyelőre a meglévő foglalási rendszerre mutat egy gomb.
+  Az aloldalak adatai viszont valósak:
+  az apartmanárak a `Káptalanfüred/Dizájn, kiadvány/káptalanfüred promó 20260323.pdf`
+  promóból és a `Káptalanfüred/Árlista/Káptalanfüred - Árlista.xlsx`-ből,
+  a bérelhető eszközök az `Árlista bérelhető eszközökről.docx`-ből,
+  a foglalás és a lemondás szabályai a `Foglalás/Foglalás-fizetés szabályai.docx`-ből,
+  a nagytábori házak és a fizetési feltételek a
+  `Dizájn, kiadvány/Nagytábor_2027_kiajánló.docx`-ből, a túrák, a közlekedés és a
+  kedvezmények pedig a `260603_KAPTALANFURED_infobook_terv.pdf` tájékoztató
+  füzetből. A 2027-es árlisták szándékosan nincsenek az oldalon, ahogy az
+  uszodánál sem.
+- **Balaton-távolság.** A `Nagytábor_2027_kiajánló.docx` 500 métert ír, a
+  2026-os promó 700 métert. Az oldalon az 500 méter szerepel, ahogy a rajzon is.
+  Eldöntendő, melyik a pontos.
 - **Aloldalak.** A három főoldal és az uszoda három aloldala van meg, a többi
   link `#`-re mutat.
 
@@ -133,6 +149,7 @@ A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap
 index.html                  az uszoda főoldala
 tichy.html                  a Tichy főoldala
 tichy-*.html                a Tichy három aloldala
+kaptalanfured-*.html        a tábor három aloldala
 kaptalanfured.html          a tábor főoldala
 assets/css/style.css        stílusok, mobilra tervezve, 768 és 900 px-nél bővül
 assets/js/main.js           menü, nyitvatartás, aktuális idősáv
