@@ -1150,3 +1150,36 @@ a:hover { color: #000000; }
   }
   .event__meta { text-align: right; white-space: nowrap; }
 }
+
+/* ==========================================================================
+   Házirend és nyitvatartás
+   ========================================================================== */
+
+.rules {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  max-width: 78ch;
+}
+.rules li {
+  position: relative;
+  padding-left: 28px;
+}
+.rules li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .62em;
+  width: 14px;
+  height: 3px;
+  background: var(--blue);
+}
+.rules--tilos li::before {
+  top: .42em;
+  width: 14px;
+  height: 14px;
+  background: var(--red);
+  clip-path: polygon(14% 0, 50% 36%, 86% 0, 100% 14%, 64% 50%, 100% 86%, 86% 100%, 50% 64%, 14% 100%, 0 86%, 36% 50%, 0 14%);
+}

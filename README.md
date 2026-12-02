@@ -29,6 +29,8 @@ utána a böngészőben `http://localhost:8000`.
 | `belepok-es-arak.html` | belépők és árak |
 | `tanfolyamok.html` | tanfolyamok és nyári tábor |
 | `savbeosztas.html` | heti sávbeosztás |
+| `nyitvatartas.html` | napi rend, ünnepek, téli leállás |
+| `hazirend.html` | a házirend kivonata |
 | `tichy.html` | Tichy Lajos Sportközpont főoldala |
 | `kaptalanfured.html` | Káptalanfüredi Tábor főoldala |
 | `tichy-palyaberles.html` | pályabérlés és árak |
@@ -87,7 +89,7 @@ A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap
   a `Dijtetelek_2027_dontes-elokeszito.docx` piaci összehasonlító táblázatából.
   A javasolt 2027-es árak szándékosan nincsenek az oldalon, mert a repó nyilvános,
   a díjtételekről pedig még nem született döntés. A szögletes zárójeles részek
-  (időszakok, életkori határ, fizetési módok, bérletszabályok) olyan adatok,
+  (időszakok, életkori határ, fizetési módok) olyan adatok,
   amiket nem találtam meg sehol, ezekre az intézménytől kell pontos szöveg.
 - **Hírek.** A három kártya címe a kispestisport.hu és a kaptalanfurediudulo.hu
   friss híreiből töltődik majd.
@@ -140,8 +142,20 @@ A Tichy nyitvatartása más, mint az uszodáé: a jelzőn lévő `data-hetkoznap
 - **Balaton-távolság.** A `Nagytábor_2027_kiajánló.docx` 500 métert ír, a
   2026-os promó 700 métert. Az oldalon az 500 méter szerepel, ahogy a rajzon is.
   Eldöntendő, melyik a pontos.
-- **Aloldalak.** A három főoldal és az uszoda három aloldala van meg, a többi
-  link `#`-re mutat.
+- **Nyitvatartás.** A napi rend a házirendből jön, az ünnepi nyitvatartás és a
+  téli leállás a `Dizájnok/2026/Ünnepi nyitvatartás és téli leállás plakát.pdf`-ről.
+  Ez a 2026-os rend, tehát évente cserélni kell. A nyitvatartás-jelző a
+  fejlécben a téli rendből számol, a nyári hétvégét még nem ismeri.
+- **Házirend.** A 2018. március 20-tól érvényes házirend kivonata, a
+  `Alapdokumentumok, szabályzatok/szabályzatok/Házirend 2018 kispesti uszoda - 20180320-tól érvényes.docx`
+  fájlból, a vendégeket érintő részekkel. A dokumentumban korrektúrás nyomok
+  vannak, ezért csak az egyértelmű részek kerültek át. A kültéri medencék és a
+  szaunák adatai szerepelnek benne, de hogy ezek ma is üzemelnek-e, azt
+  pontosítani kell, ezért egyelőre csak a nagymedence és a tanmedence adatai
+  vannak az oldalon. A teljes házirend letölthető PDF-ként kerülne fel.
+- **Aloldalak.** A három főoldal és nyolc aloldal van meg. A Tichy és
+  Káptalanfüred házirendje és nyitvatartása még `#`-re mutat, ahogy a
+  közérdekű adatok és az intezményi oldalak is.
 
 ## Szerkezet
 

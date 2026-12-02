@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Házirend | Kispesti Uszoda</title>
+<meta name="description" content="A Kispesti Uszoda házirendje: belépés, gyerekek a vízben, öltöző és értékmegőrzés, szaunázás, tanfolyami szabályok.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/logo-kispesti-uszoda.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Ubuntu:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+
+<nav class="instbar" aria-label="Az intézmény oldalai">
+  <div class="instbar__inner">
+    <a href="index.html" class="is-current">Uszoda</a>
+    <a href="tichy.html">Tichy és rendezvények</a>
+    <a href="kaptalanfured.html">Káptalanfüred</a>
+    <span class="instbar__note">Kispesti Uszoda és Sportközpont intézményei</span>
+  </div>
+</nav>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="masthead__logo" href="index.html" aria-label="Kispesti Uszoda, főoldal">
+      <img src="assets/img/logo-kispesti-uszoda.svg" alt="Kispesti Uszoda logó" width="180" height="50">
+    </a>
+
+    <div class="masthead__tools">
+      <p class="status" id="nyitvatartas-jelzo" hidden>
+        <span class="status__dot" aria-hidden="true"></span>
+        <b class="status__label">Most nyitva</b>
+        <span class="status__detail">ma 21:00-ig</span>
+      </p>
+
+      <button type="button" class="btn-menu" id="menu-nyit" aria-expanded="false" aria-controls="fomenu">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menü
+      </button>
+
+      <a class="btn btn--blue masthead__cta" href="belepok-es-arak.html">Belépők és árak</a>
+
+      <div class="logo-slot logo-slot--onk" aria-hidden="true">Kispest<br>Önkormányzata<br>logó</div>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="fomenu" hidden>
+  <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Főmenü">
+    <div class="menu__top">
+      <span class="menu__title">Menü</span>
+      <button type="button" class="btn-menu btn-menu--close" id="menu-zar">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        Bezárás
+      </button>
+    </div>
+    <div class="menu__cols">
+      <nav aria-label="Uszoda">
+        <h2 class="menu__h">Uszoda</h2>
+        <a href="belepok-es-arak.html">Belépők és árak</a>
+        <a href="tanfolyamok.html">Tanfolyamok</a>
+        <a href="savbeosztas.html">Sávbeosztás</a>
+        <a href="nyitvatartas.html">Nyitvatartás</a>
+        <a href="hazirend.html">Házirend</a>
+      </nav>
+      <nav aria-label="Intézmény">
+        <h2 class="menu__h">Intézmény</h2>
+        <a href="#">Rólunk</a>
+        <a href="#">Közérdekű adatok</a>
+        <a href="#">SZMSZ és szabályzatok</a>
+        <a href="#">Pályázatok</a>
+        <a href="#">Álláshirdetések</a>
+      </nav>
+      <nav aria-label="Létesítmények">
+        <h2 class="menu__h">Létesítmények</h2>
+        <a href="index.html">Kispesti Uszoda</a>
+        <a href="tichy.html">Tichy Lajos Sportközpont</a>
+        <a href="kaptalanfured.html">Káptalanfüredi Tábor</a>
+      </nav>
+      <div class="menu__contact">
+        <h2 class="menu__h">Kapcsolat</h2>
+        <p>1191 Budapest,<br>Simonyi Zs. u. 31.</p>
+        <p><a href="tel:+3612806095">+36 1 280-6095</a><br>
+           <a href="tel:+36203172014">+36 20 317 2014</a><br>
+           <a href="mailto:uszoda@kispest.hu">uszoda@kispest.hu</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="pagehead">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Hol járok">
+      <a href="index.html">Kispesti Uszoda</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Házirend</span>
+    </nav>
+    <p class="pagehead__kicker">Uszoda</p>
+    <h1 class="pagehead__h1">Házirend</h1>
+    <p class="pagehead__lead">Mit kell tudni, mielőtt beljebb jön. A lényeg röviden, a korhatárokkal, az értékmegőrzéssel és a szaunaszabályokkal együtt.</p>
+  </div>
+</section>
+
+<main id="tartalom" class="wrap main">
+  <p class="notice">
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.6"/></svg>
+    Ez a 2018. március 20-tól érvényes házirend kivonata, a vendégeket érintő részekkel. A teljes dokumentum letölthető változata a végleges oldalra kerül fel.
+  </p>
+
+  <section class="block" id="belepes">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Mindenkire vonatkozik</p>
+          <h2 class="block__h2">Belépés és bent tartózkodás</h2>
+        </div>
+      </div>
+    </div>
+    <ul class="rules">
+      <li>Az uszodában csak érvényes belépővel lehet tartózkodni. A karszalagot kérjük a karon hordani, a bérletet pedig kérésre bemutatni.</li>
+      <li>A 14 év alatti gyermek nagykorú vagy oktatói felügyelet nélkül nem tartózkodhat az uszoda területén. A kísérő nagykorúnak külön jegyet kell váltania.</li>
+      <li>A medencéket mindenki a saját felelősségére veszi igénybe.</li>
+      <li>A medencetérbe utcai cipővel belépni tilos, papucs vagy cipővédő használata kötelező.</li>
+      <li>A medencék és a szaunák használata előtt a zuhanyozás kötelező.</li>
+      <li>Fürdősapka vagy úszósapka nélkül nem lehet a vízben tartózkodni. Ez alól csak a nyári kültéri medence kivétel.</li>
+      <li>Az uszoda területén biztonsági kamerarendszer működik. Fotózni és videózni csak engedéllyel lehet.</li>
+      <li>Oktatást csak az uszoda saját vagy megbízott oktatói, illetve a sávbérlők oktatói végezhetnek.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="gyerekek">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Korhatárok</p>
+          <h2 class="block__h2">Gyerekek a vízben</h2>
+        </div>
+      </div>
+    </div>
+    <ul class="rules">
+      <li>A mélyvizes medencét csak úszni tudók használhatják.</li>
+      <li>A tanmedencét olyan szobatiszta gyermekek használhatják, akiknek a víz legfeljebb vállmagasságig ér, szülői vagy edzői felügyelettel.</li>
+      <li>Négyéves kor alatt a mélyvizes medence és a tanmedence használata tilos. Kivétel a babaúszás tanfolyam, szülői és oktatói felügyelettel.</li>
+      <li>Három év alatti, illetve nem szobatiszta gyermek csak úszópelenkában jöhet be.</li>
+      <li>A gyermekét átöltöztető szülő a saját nemének megfelelő öltözőt használhatja, de ott a gyermek csak hatéves korig öltözhet át. Hat év felett a gyermek a nemének megfelelő öltözőbe megy.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="tilos">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Ami tilos</p>
+          <h2 class="block__h2">Amit kérünk, hogy ne</h2>
+        </div>
+      </div>
+    </div>
+    <ul class="rules rules--tilos">
+      <li>Dohányozni az uszoda teljes területén, az erre kijelölt helyeken kívül.</li>
+      <li>Az öltözőkben és a medencetérben étkezni, szeszes italt fogyasztani.</li>
+      <li>Az uszoda területén szaladgálni, a medencébe beugrani, a medencében ugrálni, fröcskölni, zajongani.</li>
+      <li>Labdázni, a többi vendéget zavaró játékot folytatni. Labdajáték csak a hivatalos vízilabdaedzéseken engedélyezett.</li>
+      <li>Törékeny vagy sérülést okozó tárgyat a medence környékére vinni.</li>
+      <li>Gumimatracot, felfújható úszógumit és csónakot a medencébe vinni.</li>
+      <li>Állatot behozni az uszoda területére.</li>
+      <li>A medencék vizét szennyezni, a medencében vagy a szaunában szappant, sampont használni, borotválkozni.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="oltozo">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Öltöző</p>
+          <h2 class="block__h2">Értékmegőrzés és felelősség</h2>
+        </div>
+      </div>
+    </div>
+    <ul class="rules">
+      <li>Belépéskor minden vendég vonalkódos karszalagot kap. A kapu érvényes vonalkóddal automatikusan be- és kienged.</li>
+      <li>Az értékmegőrző a kabinban található, a belépőjegy váltásakor igényelhető. Csomagot, táskát, hátizsákot és laptopot biztonsági okokból nem tudunk megőrzésre átvenni.</li>
+      <li>Az uszoda az öltözőszekrényben és az őrizetlenül hagyott tárgyakért nem vállal felelősséget, kizárólag az értékmegőrzőbe leadott tárgyakért.</li>
+      <li>A karszalag elvesztése esetén 3 000 forint, a bérlet vagy belépőkártya elvesztése esetén 2 000 forint pótdíj fizetendő.</li>
+      <li>A talált tárgyakat a kabinosnál lehet leadni, és az uszoda három hónapig őrzi őket.</li>
+      <li>Kárt haladéktalanul kérjük bejelenteni, erről jegyzőkönyv készül. A létesítmény elhagyása után reklamációt nem tudunk elfogadni.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="szauna">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Szauna</p>
+          <h2 class="block__h2">Szaunázási szabályok</h2>
+        </div>
+      </div>
+    </div>
+    <ul class="rules">
+      <li>A szaunát mindenki a saját felelősségére használja.</li>
+      <li>Csak száraz testtel és fürdőruhában lépjen be, és használjon törölközőt a padon.</li>
+      <li>A papucsot kérjük kint hagyni.</li>
+      <li>Vízen és illatosító olajon kívül más folyadékot nem szabad használni. Az illóolajat csak vízzel hígítva, és csak a szaunában ülők egyetértésével.</li>
+      <li>14 év alatti gyermek csak szülői felügyelettel tartózkodhat a szaunában, hatéves kor alatt pedig egyáltalán nem szaunázhat.</li>
+      <li>Lázas betegség, ízületi gyulladás, visszérprobléma, szív- és keringési rendellenesség, vesebetegség esetén, valamint alkoholos állapotban a szaunázás tilos.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="tanfolyam">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Tanfolyamok</p>
+          <h2 class="block__h2">Ami az oktatásra jár</h2>
+        </div>
+      </div>
+    </div>
+    <ul class="rules">
+      <li>A tanfolyamra érkező gyermekek az oktatás előtt negyed órával léphetnek be az öltözőbe, és a tanfolyam után legkésőbb fél órával el kell hagyniuk.</li>
+      <li>A tanfolyamon csak érvényes tanfolyami bérlettel lehet részt venni, a pénztárban vásárolt gyermekjeggyel nem.</li>
+      <li>A hétvégi tanfolyami bérletek a kiállítástól számított két hónapig érvényesek. A baba-mama bérletek érvényessége korlátlan.</li>
+      <li>A tanfolyam ideje alatt a medencetérben csak a tanfolyamra befizetett vendégek tartózkodhatnak.</li>
+      <li>A szülőknek és kísérőknek minden hónap utolsó napján bemutató órát tartunk, erre külön jegy váltható. Szeptemberben beszoktatás céljából kísérőjegy nélkül is be lehet jönni.</li>
+      <li>Az ebihal és a vízicsikó csoportban a szülők öltöztető kártyát igényelhetnek. Ez a csoportos öltözőbe enged be, napi két alkalommal, összesen húsz percre.</li>
+    </ul>
+  </section>
+
+  <section class="block" id="medencek">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Adatok</p>
+          <h2 class="block__h2">Medencék</h2>
+        </div>
+      </div>
+    </div>
+    <dl class="facts">
+      <div class="fact">
+        <dt>Nagymedence</dt>
+        <dd>33 és fél méter hosszú, 16 méter széles, hat sávval. Vízmélység 150-170 cm, vízhőfok 26-28 fok. Egyszerre 106-an lehetnek benne, a lelátón 250-en férnek el.</dd>
+      </div>
+      <div class="fact">
+        <dt>Tanmedence</dt>
+        <dd>16-szor 8 méter, 60-90 cm mély, a víz 30-32 fok, csecsemőúszásnál 31,5-32 fok. Egyszerre 45-en lehetnek benne.</dd>
+      </div>
+    </dl>
+    <p class="lanes__note">A kültéri medencék és a szaunák adatai a házirendben szerepelnek, ezek üzemelését a végleges oldal előtt pontosítjuk.</p>
+
+  </section>
+
+  <section class="block">
+    <div class="block__head">
+      <div class="block__title">
+        <span class="block__rule" aria-hidden="true"></span>
+        <div>
+          <p class="block__kicker">Jó tudni</p>
+          <h2 class="block__h2">Panasz és segítség</h2>
+        </div>
+      </div>
+    </div>
+    <dl class="facts">
+      <div class="fact">
+        <dt>Panaszkönyv</dt>
+        <dd>A pénztárnál kérhető. A bejegyzést az uszoda vezetője kivizsgálja, és 30 napon belül választ ad.</dd>
+      </div>
+      <div class="fact">
+        <dt>Elsősegély</dt>
+        <dd>Az uszodamesterek állnak rendelkezésre, sérülés esetén azonnal értesítik a mentőket.</dd>
+      </div>
+      <div class="fact">
+        <dt>Sportolók</dt>
+        <dd>Az öltözőt az edzés előtt 20 perccel lehet igénybe venni, és az edzés után 20 perccel el kell hagyni az uszodát.</dd>
+      </div>
+      <div class="fact">
+        <dt>A teljes házirend</dt>
+        <dd>A pénztárnál és az előcsarnokban kifüggesztve olvasható.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="block">
+    <div class="nextup">
+      <a class="nextup__item" href="belepok-es-arak.html">
+        <span class="nextup__num" aria-hidden="true">01</span>
+        <span>
+          <b>Belépők és árak</b>
+          <span class="nextup__lead">Jegyek, bérletek, kedvezmények</span>
+        </span>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="nextup__item" href="nyitvatartas.html">
+        <span class="nextup__num" aria-hidden="true">04</span>
+        <span>
+          <b>Nyitvatartás</b>
+          <span class="nextup__lead">Napi rend, ünnepek, téli leállás</span>
+        </span>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<svg class="wave" aria-hidden="true" viewBox="0 0 1440 40" preserveAspectRatio="none">
+  <path d="M0 22 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V40 H0z" fill="#4193CD"/>
+</svg>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__cols">
+      <div>
+        <h2 class="footer__h">Kispesti Uszoda</h2>
+        <p>1191 Budapest, Simonyi Zs. u. 31.<br>
+          <a href="tel:+3612806095">+36 1 280-6095</a><br>
+          <a href="tel:+36203172014">+36 20 317 2014</a><br>
+          <a href="mailto:uszoda@kispest.hu">uszoda@kispest.hu</a>
+        </p>
+      </div>
+      <nav aria-label="Uszoda">
+        <h2 class="footer__h">Uszoda</h2>
+        <a href="belepok-es-arak.html">Belépők és árak</a>
+        <a href="tanfolyamok.html">Tanfolyamok</a>
+        <a href="savbeosztas.html">Sávbeosztás</a>
+        <a href="nyitvatartas.html">Nyitvatartás</a>
+        <a href="hazirend.html">Házirend</a>
+      </nav>
+      <nav aria-label="Létesítményeink">
+        <h2 class="footer__h">Létesítményeink</h2>
+        <a href="index.html">Kispesti Uszoda</a>
+        <a href="tichy.html">Tichy Lajos Sportközpont</a>
+        <a href="kaptalanfured.html">Káptalanfüredi Tábor</a>
+      </nav>
+      <nav aria-label="Tudnivalók">
+        <h2 class="footer__h">Tudnivalók</h2>
+        <a href="#">Adatkezelés</a>
+        <a href="#">Impresszum</a>
+        <a href="#">Akadálymentességi nyilatkozat</a>
+      </nav>
+    </div>
+
+    <div class="partners">
+      <div class="logo-slot" aria-hidden="true">Kispest Önkormányzata logó</div>
+      <div class="logo-slot" aria-hidden="true">Partnerlogó helye</div>
+      <p class="partners__copy">© Kispesti Uszoda és Sportközpont 2027</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="quickbar" aria-label="Gyors elérés">
+  <a href="tel:+3612806095">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+    Hívás
+  </a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Kispesti+Uszoda+Budapest+Simonyi+Zsigmond+utca+31" target="_blank" rel="noopener">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    Útvonal
+  </a>
+  <a href="mailto:uszoda@kispest.hu">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>
+    E-mail
+  </a>
+</nav>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
